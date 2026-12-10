@@ -1,0 +1,27 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime data and generated reports
+/data/
+/reports/
+/cache/
+*.log
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
