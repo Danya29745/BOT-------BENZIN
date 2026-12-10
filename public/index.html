@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#10131c">
+  <title>Suveren — аудит сайта</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brand-mark">S</div>
+      <div><div class="eyebrow">SITE SECURITY AUDIT</div><h1>Suveren</h1></div>
+      <div class="status-dot" title="Сервис готов"></div>
+    </header>
+
+    <section class="intro">
+      <div class="tag">ПРОВЕРКА САЙТА</div>
+      <h2>Узнайте, насколько<br>защищён ваш сайт</h2>
+      <p>Иностранные сервисы, 152-ФЗ, блокировки, почта и безопасность — в одном отчёте.</p>
+    </section>
+
+    <section class="panel">
+      <label for="domain">Адрес сайта</label>
+      <div class="field-wrap">
+        <span class="globe">◎</span>
+        <input id="domain" type="text" inputmode="url" autocomplete="url" placeholder="example.ru" maxlength="253">
+      </div>
+      <button id="run" class="primary">Запустить проверку <span>↗</span></button>
+      <p class="hint">Проверяйте только сайты, которые вы вправе анализировать. Проверка использует общедоступные данные.</p>
+    </section>
+
+    <section id="progress" class="panel progress hidden">
+      <div class="progress-head"><span class="spinner"></span><strong id="progress-title">Запускаем проверку</strong></div>
+      <p id="progress-message">Подключаемся к сервису…</p>
+      <div class="track"><div class="bar"></div></div>
+      <div class="small">Обычно проверка занимает 1–2 минуты</div>
+    </section>
+
+    <section id="result" class="panel result hidden">
+      <div class="success">✓</div>
+      <h3>Отчёт готов</h3>
+      <p id="result-domain"></p>
+      <button id="download" class="primary">Открыть HTML-отчёт <span>↗</span></button>
+      <button id="again" class="secondary">Проверить другой сайт</button>
+    </section>
+
+    <footer><span>SUVEREN · OPEN SOURCE</span><span>Не является юридическим заключением</span></footer>
+    <div id="toast" class="toast hidden"></div>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

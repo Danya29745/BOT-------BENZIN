@@ -1,0 +1,12 @@
+# Зависимости бота и Suveren (пакет запускается из папки src/, отдельная установка не нужна)
+aiogram>=3.13,<4
+aiohttp>=3.10,<4
+httpx>=0.27,<0.30
+httpcore>=1.0,<2
+certifi>=2026.10.19
+dnspython>=2.9.2
+typer>=0.12
+rich>=13.7
+jinja2>=3.1
+cryptography>=42
+brotli>=1.2
